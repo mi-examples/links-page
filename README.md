@@ -1,4 +1,13 @@
 # Links Page
+
+## ⚠️ Disclaimer
+
+This repository is provided as an example only. It is not actively maintained, and its
+dependencies (npm packages and any bundled third-party libraries) are not monitored or
+updated for security vulnerabilities, so it may contain components with known security issues.
+Use it at your own risk, and review and update all dependencies before using any part of it
+in your own environment.
+
 ## Introduction
 A dense catalog of links, driven by Metric Insights Folders
 
@@ -58,4 +67,3 @@ Once you have made all the changes, click **[Save]**.
 1. To display the Portal Page, select **[View]** in the **_Portal Page Editor_**. 
 <br>
 The Links Portal Page is displayed. 
-
